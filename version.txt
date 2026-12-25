@@ -1,23 +1,71 @@
-version=1.4.0
-url=https://mediafire.com/file/5a4grah71ll7trx/NAT+MobileLab+V1.3.rar/file
-
+version=1.5.0
+url=https://www.mediafire.com/file/r5r9mz9x29ho1sm/NAT_MobileLab_Setup_v1.5.rar/file
 
 ============================================================
-🚀 NAT MobileLab V1.4 - Official Update Release Notes 🚀
-============================================================
+🚀 NAT MobileLab V1.5 - Official Update Release Notes 🚀
 
-✨ ما الجديد في إصدار V1.4:
-✅ إضافة واجهة SPD / UNISOC Service المتكاملة لإدارة هواتف معالجات Unisoc / Spreadtrum.
-✅ تحديث وتطوير أزرار وضع DIAG بالكامل:
-  • Enter DIAG: دخول ذكي وسريع إلى وضع DIAG تلقائياً لمختلف الشركات.
-  • Read Info [DIAG]: قراءة شاملة ودقيقة لكافة بيانات الجهاز (IMEI1, IMEI2, S/N, WiFi/BT MAC, Platform, Android Version, Bootloader) مع حفظ نسخة احتياطية تلقائية.
-  • Factory Reset [DIAG]: إعادة ضبط المصنع بأمان تام مع أخذ نسخة احتياطية تلقائية لملفات الهوية (IMEI) قبل المسح.
-  • Reboot Normal [DIAG]: خروج آمن وسريع من وضع DIAG إلى الوضع الطبيعي.
-✅ تحسينات السجل والتحكم: إظهار اسم العملية تلقائياً في بداية السجل، وتحديث زر الإيقاف الفوري (Stop) ليعمل بكفاءة 100% مع إلغاء العمليات فوراَ وإعادة تفعيل كافة الأزرار بسلاسة تامة.
-
-⚙️ قيد التطوير (قريباً في التحديثات القادمة):
-• يجري العمل حالياً على استكمال وتفعيل باقي أزرار قسم BROM / FDL وعمليات قراءة وكتابة البارتشنات (Partitions).
+✨ ما الجديد في إصدار V1.5:
+✅ إضافة الوضع الليلي الكامل (Full Dark Mode) بتصميم مريح وعصري لكافة نوافذ وأقسام البرنامج.
+✅ إضافة أزرار فتح وقفل البوتلودر (Unlock Bootloader & Relock Bootloader) لأجهزة معالجات UNISOC / SPD المدعومة.
+✅ إعادة تصميم لوحة العمليات (Service Operations) بتقسيم ذكي ومنظم (DIAG Service, Format, Security, Bootloader) لتسهيل الوصول السريع للفنيين.
+✅ تطوير قائمة اختيار الموديلات الذكية (Smart Model Grouping) لعرض اسم الهاتف مع جميع طرازاته الفرعية معاً، وتسريع البحث في الخلفية والذاكرة المؤقتة (Cache) دون أي تجميد للواجهة.
+✅ تحسينات شاملة في استقرار الواجهة وسرعة الاستجابة والتعرف التلقائي على ملفات البوت (FDL1 / FDL2).
+⚙️ المعالجات المضافة (Direct UNISOC / SPD SoCs):
+• SC9863A | T610 | T618 | T700 | UMS512 | UMS9230
+📱 الموديلات الجديدة المضافة (47 موديل جديد):
+🔹 Realme:
+• Realme C11 (2021) (RMX3231)
+• Realme C21Y (RMX3261 / RMX3263)
+• Realme C25Y (RMX3265 / RMX3268 / RMX3269)
+• Realme C31 (RMX3501)
+• Realme C33 (RMX3624)
+• Realme C35 (RMX3511)
+• Realme C51 (RMX3830)
+• Realme C53 (RMX3760)
+• Realme C61 (RMX3939)
+• Realme C63 (RMX3939)
+• Realme C71 (RMX5303)
+• Realme Narzo 50i Prime (RMX3506)
+• Realme Note 50 (RMX3834)
+• Realme Note 70 (RMX5313)
+• Realme Note 70T (RMX5313)
+🔹 Infinix:
+• Infinix Hot 12 Play NFC (X6816D)
+• Infinix Hot 12 Pro (X668C)
+• Infinix Hot 30i (X669 / X669D)
+• Infinix Smart 8 (X6525D)
+• Infinix Smart 8 HD (X6525)
+• Infinix Smart 10 HD (X6525D)
+🔹 Tecno:
+• Tecno Pop 9 (KL4)
+• Tecno Spark Go 1 (KL4)
+🔹 itel:
+• itel P40+ (P683L)
+• itel S23 (S665L / S665LN)
+• itel Vision 3
+• itel Vision 3 Plus
+• itel Vision 5 Plus
+🔹 ZTE:
+• ZTE Blade A5 (2019)
+• ZTE Blade A7
+• ZTE Blade A31
+• ZTE Blade A51
+• ZTE Blade A52
+• ZTE Blade A71 (A7030)
+• ZTE Blade V2020 Smart
+• ZTE Voyage 40SE
+🔹 Motorola:
+• Motorola Moto E13
+• Motorola Moto G04 (XT2421-2 / XT2421-3)
+• Motorola Moto G14 (PAYF0010IN)
+• Motorola Moto G20 (XT2128)
+🔹 Samsung & Nokia:
+• Samsung Galaxy Tab A8 (SM-T509)
+• Nokia C3
+• Nokia G21
+🔹 Other Brands:
+• Meizu Note 16
+• Blackview A85
+• Hisense V40 (HLTE229)
 
 👨‍💻 تطوير: Nuri Al-Taie Technologies
-============================================================
-
